@@ -148,6 +148,8 @@ Ask when they're going to release a firmware update that solves it.
     [cake-autorate](https://github.com/lynxthecat/cake-autorate)
     algorithm adapts to the current network conditions to 
     minimize latency.
+    See [cake-autorate for variable rate links](cake-autorate.md)
+    for tuning tips.
 
 Your network's responsiveness is in _your_ hands...
 
