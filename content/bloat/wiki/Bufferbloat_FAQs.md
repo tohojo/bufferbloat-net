@@ -211,6 +211,9 @@ The [cake-autorate](https://github.com/lynxthecat/cake-autorate#cake-with-adapti
 algorithm continually monitors traffic and latency,
 and adjusts the CAKE parameters up and down to give the
 highest throughput while minimizing latency.
+Our [cake-autorate page](cake-autorate.md) explains
+why these links vary, how to tune cake-autorate,
+and how to check the result.
 
 ### Question #3.7: Won't all those queues "clog up" my router's memory?
 
