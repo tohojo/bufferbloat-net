@@ -35,10 +35,13 @@ We are evaluating several platforms for future work:
 
 ### x86\_64 (rangeley)
 
-http://www.supermicro.nl/products/motherboard/Atom/X10/A1SRi-2558F.cfm\
-http://www.compex.com.sg/productdetailinfo.asp?model=WLE350NX&acc1Panel=1\
-http://www.zcomax.co.uk/products/index.php/products/wlan-module/802-11ac-minipci-e-module\
-http://www.streakwave.com/Itemdesc.asp?ic=RB14e&eq=&Tp=
+-   [Supermicro A1SRi-2558F motherboard](https://www.supermicro.com/en/products/motherboard/A1SRi-2558F)
+-   [Compex WLE350NX](https://web.archive.org/web/20140912095908/http://www.compex.com.sg/productdetailinfo.asp?model=WLE350NX&acc1Panel=1)
+    (archived copy)
+-   [Zcomax AC-920 802.11ac mini PCIe card (Qualcomm Atheros QCA9880)](https://web.archive.org/web/20150105053324/http://www.zcomax.co.uk/products/index.php/products/wlan-module/802-11ac-minipci-e-module)
+    (archived copy)
+-   [MikroTik RB14e four-slot miniPCIe to PCIe adapter](https://web.archive.org/web/20151024040113/http://www.streakwave.com/Itemdesc.asp?ic=RB14e&eq=&Tp=)
+    (archived copy of the Streakwave listing)
 
 ### Qualcom/Atheros
 
