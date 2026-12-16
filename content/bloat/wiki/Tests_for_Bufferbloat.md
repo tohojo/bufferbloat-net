@@ -36,6 +36,8 @@ Web, iOS, and Android apps that measure latency
 Provides very detailed statistics of data rates and latency
 * [LibreQoS Bufferbloat Test](https://bufferbloat.libreqos.com/)
 Multi-phase test with Bufferbloat grade and Quality of Outcome scores
+* [speedtesting.app Bufferbloat Test](https://speedtesting.app/)
+Grades download and upload separately and compares runs before and after an SQM change
 
 ## Quick: Test for Bufferbloat
 
